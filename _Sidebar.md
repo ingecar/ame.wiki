@@ -1,4 +1,5 @@
-### uno
-* [archivo 1](archivo-1)
--------
-### dos
+### Navegación
+
+* [Tecnologías utilizadas](tecnologias-utilizadas)
+* [Desarrolladores](desarrolladores)
+* [Versiones](versiones)
