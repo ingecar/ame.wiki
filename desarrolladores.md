@@ -1,3 +1,3 @@
 # Desarrolladores
 
-*(Esperando indicaciones del contenido)*
+* **Jorge Cardona** - Ingeniero de Software
